@@ -4,4 +4,9 @@
 Prints the entry text.
 """
 
-print("""Log everything you do today, because tomorrow you will not remember why the code works, only that it does.""")
+# The advice: what to do, and why it matters tomorrow.
+DO = "Log everything you do today,"
+WHY = "because tomorrow you will not remember why the code works,"
+STING = "only that it does."
+
+print(f"{DO} {WHY} {STING}")
